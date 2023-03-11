@@ -1,4 +1,4 @@
-## list for 1.0
+## mod list for 1.0
 
 - 3D Skin Layers - https://modrinth.com/mod/3dskinlayers
 - BetterF3 - https://modrinth.com/mod/betterf3/
