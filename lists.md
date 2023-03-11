@@ -30,4 +30,6 @@
 - Starlight - https://modrinth.com/mod/starlight/
 - YetAnotherConfigLib - https://modrinth.com/mod/yacl/
 
-## Resource packs recommendations
+## Resource packs
+Default Dark mode
+https://modrinth.com/resourcepack/default-dark-mode
