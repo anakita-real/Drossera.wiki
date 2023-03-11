@@ -29,3 +29,5 @@
 - Sound Physics Remastered - https://modrinth.com/mod/sound-physics-remastered/
 - Starlight - https://modrinth.com/mod/starlight/
 - YetAnotherConfigLib - https://modrinth.com/mod/yacl/
+
+## Resource packs recommendations
